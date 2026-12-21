@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- Project-specific ---
+# Never commit generated or real data (EDI files, extracts)
+data/
+*.csv
+*.parquet
+*.x12
+*.edi
+*.837
+*.835
+*.834
+output/
+
+# Databricks local config and secrets
+.databricks/
+.databrickscfg
+secrets/

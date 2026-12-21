@@ -1,0 +1,7 @@
+# Local development and tests (Databricks provides Spark at runtime)
+pyspark>=3.5
+delta-spark>=3.1
+pytest>=8.0
+chispa>=0.10
+ruff>=0.5
+faker>=25.0

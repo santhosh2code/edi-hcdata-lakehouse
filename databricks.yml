@@ -1,0 +1,19 @@
+# Databricks Asset Bundle configuration
+# Jobs and targets are filled in during the CI/CD milestone (see README roadmap).
+bundle:
+  name: edi-hcdata-lakehouse
+
+include:
+  - resources/*.yml
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://<your-workspace>.azuredatabricks.net
+
+  prod:
+    mode: production
+    workspace:
+      host: https://<your-workspace>.azuredatabricks.net
