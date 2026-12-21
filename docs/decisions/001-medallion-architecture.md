@@ -5,7 +5,7 @@
 
 ## Context
 
-A health plan receives and sends many X12 transaction sets (834, 820, 270/271, 837, 276/277, 278, 835, 999) from many trading partners. Files arrive late, get resent, carry corrections, and sometimes fail envelope validation. Analysts need trusted, PHI-safe tables that connect a member and a claim across transaction sets, and engineers need to reprocess history when a parsing or business rule changes.
+A healthcare insurance company receives and sends many X12 transaction sets (834, 820, 270/271, 837, 276/277, 278, 835, 999) from many trading partners. Files arrive late, get resent, carry corrections, and sometimes fail envelope validation. Analysts need trusted, PHI-safe tables that connect a member and a claim across transaction sets, and engineers need to reprocess history when a parsing or business rule changes.
 
 ## Decision
 
