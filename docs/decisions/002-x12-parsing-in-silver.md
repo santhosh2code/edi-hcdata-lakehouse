@@ -21,5 +21,5 @@ Option 2. Bronze splits each file into transaction sets and keeps the raw segmen
 
 - A parser bug never loses data: fix the parser and re-run silver from bronze.
 - New transaction sets are added by writing one parser, without touching ingestion.
-- Envelope checks (control number matching, segment counts in SE/GE/IEA) run early, in bronze, so bad files are quarantined before parsing.
+- HIPAA validation is not done here: the on-prem engine owns it, and silver parses only transactions it accepted (see [003](003-validation-on-prem-results-in-silver.md)).
 - More work than buying a translator, but it shows the parsing and data modeling skills the project is meant to demonstrate.
